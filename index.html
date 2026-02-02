@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SportSmart | Gear Up</title>
+  <!-- keep your filename; change to styles.css if that's what you saved -->
+  <link rel="stylesheet" href="Style.css" />
+  <script src="main.js"></script>
+
+</head>
+<body>
+  <!-- ============== HEADER (Amazon-like) ============== -->
+  <header class="main-header">
+    <div class="top-nav">
+      <div class="left-section">
+        <a href="index.html" class=
+        
+        
+        "logo" aria-label="SportSmart Home">🏈 SportSmart</a>
+        <div class="location" aria-live="polite">Delivering to Taylorsville 40071</div>
+      </div>
+
+      <form class="search-section" id="navSearch" role="search" aria-label="Site search">
+        <label class="visually-hidden" for="navCategory">Category</label>
+        <select class="category-filter" id="navCategory" name="category">
+          <option value="all">All</option>
+          <option value="football">Football</option>
+          <option value="basketball">Basketball</option>
+          <option value="fishing">Fishing</option>
+          <option value="baseball">Baseball</option>
+          <option value="mma">MMA</option>
+          <option value="soccer">Soccer</option>
+        </select>
+
+        <label class="visually-hidden" for="searchInput">Search</label>
+        <input id="searchInput" type="text" placeholder="Search SportSmart..." class="search-input" />
+
+        <button class="search-btn" type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <div class="right-section">
+        <button class="account" type="button" aria-haspopup="menu">
+          <span>Hello, sign in</span><br><strong>Account &amp; Lists</strong>
+        </button>
+        <a class="orders" href="#" title="Returns & Orders">Returns<br><strong>&amp; Orders</strong></a>
+        <a class="cart" href="cart.html" aria-label="Cart">
+          🛒 <span id="cart-count">0</span> Cart
+        </a>
+      </div>
+    </div>
+
+    <nav class="filter-nav" aria-label="Departments">
+      <a href="#" data-filter="all" class="active">All</a>
+      <a href="#" data-filter="football">Football</a>
+      <a href="#" data-filter="baseball">Baseball</a>
+      <a href="#" data-filter="soccer">Soccer</a>
+      <a href="#" data-filter="mma">MMA</a>
+      <a href="#" data-filter="fishing">Fishing</a>
+      <a href="#" data-filter="basketball">Basketball</a>
+    </nav>
+  </header>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero" role="img" aria-label="Summer Blowout – Up to 40% Off">
+    <div class="hero-content">
+      <span class="promo-badge">🔥 SUMMER BLOWOUT</span>
+      <h1>Up to 40% Off All Sports Gear</h1>
+      <p class="subtext">LIMITED TIME • FREE SHIPPING OVER $50</p>
+      <a class="cta-btn" href="#top-picks">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- ============== HOT DEALS CAROUSEL (static HTML; JS optional) ============== -->
+  <section class="deals-carousel-3d" aria-labelledby="hot-deals-title">
+    <h2 id="hot-deals-title">🎯 Hot Deals</h2>
+    <div class="carousel-3d-container">
+      <button class="carousel-btn prev" aria-label="Previous deal">❮</button>
+      <div class="carousel-3d" id="carousel3d">
+        <article class="carousel-item">
+          <img src="images/baseball4.jpg" alt="Louisville Slugger bat" />
+          <h4>Slugger Bat</h4>
+          <p class="deal-price">$149.99 <span>$179.99</span></p>
+        </article>
+        <article class="carousel-item">
+          <img src="images/fishing2.jpg" alt="Berkley tackle set" />
+          <h4>Berkley Tackle</h4>
+          <p class="deal-price">$24.99 <span>$34.99</span></p>
+        </article>
+        <article class="carousel-item">
+          <img src="images/mma2.jpg" alt="Elite shin guards" />
+          <h4>Shin Guards</h4>
+          <p class="deal-price">$89.99 <span>$109.99</span></p>
+        </article>
+        <article class="carousel-item">
+          <img src="images/soccer1.jpg" alt="Match soccer ball" />
+          <h4>Soccer Ball</h4>
+          <p class="deal-price">$29.99 <span>$39.99</span></p>
+        </article>
+      </div>
+      <button class="carousel-btn next" aria-label="Next deal">❯</button>
+    </div>
+  </section>
+
+  <!-- ============== PRODUCT GRID ============== -->
+  <section class="products" id="top-picks" aria-labelledby="top-picks-title">
+    <h2 id="top-picks-title">Top Picks</h2>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Football -->
+      <article class="product-card" data-category="football" data-id="p-fb-001">
+        <img src="images/football1.jpg" alt="Wilson Official NFL Football" />
+        <h3 class="product-title">Wilson Official NFL Football</h3>
+        <p class="price" data-price="39.99">$39.99</p>
+        <button class="add-to-cart" data-add="p-fb-001">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="football" data-id="p-fb-002">
+        <img src="images/football2.jpg" alt="Nike Vapor Edge Pro 360" />
+        <h3 class="product-title">Nike Vapor Edge Pro 360</h3>
+        <p class="price" data-price="129.99">$129.99</p>
+        <button class="add-to-cart" data-add="p-fb-002">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="football" data-id="p-fb-003">
+        <img src="images/football3.jpg" alt="Under Armour Football Gloves" />
+        <h3 class="product-title">Under Armour Football Gloves</h3>
+        <p class="price" data-price="44.99">$44.99</p>
+        <button class="add-to-cart" data-add="p-fb-003">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="football" data-id="p-fb-004">
+        <img src="images/football4.jpg" alt="Schutt Football Helmet" />
+        <h3 class="product-title">Schutt Football Helmet</h3>
+        <p class="price" data-price="199.99">$199.99</p>
+        <button class="add-to-cart" data-add="p-fb-004">Add to Cart</button>
+      </article>
+
+      <!-- Baseball -->
+      <article class="product-card" data-category="baseball" data-id="p-bb-001">
+        <img src="images/baseball1.jpg" alt="Rawlings Baseball Glove" />
+        <h3 class="product-title">Rawlings Baseball Glove</h3>
+        <p class="price" data-price="59.99">$59.99</p>
+        <button class="add-to-cart" data-add="p-bb-001">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="baseball" data-id="p-bb-002">
+        <img src="images/baseball2.jpg" alt="Easton BBCOR Bat" />
+        <h3 class="product-title">Easton BBCOR Bat</h3>
+        <p class="price" data-price="199.99">$199.99</p>
+        <button class="add-to-cart" data-add="p-bb-002">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="baseball" data-id="p-bb-003">
+        <img src="images/baseball3.jpg" alt="Baseball Batting Helmet" />
+        <h3 class="product-title">Baseball Batting Helmet</h3>
+        <p class="price" data-price="39.99">$39.99</p>
+        <button class="add-to-cart" data-add="p-bb-003">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="baseball" data-id="p-bb-004">
+        <img src="images/baseball4.jpg" alt="Louisville Slugger Bat" />
+        <h3 class="product-title">Louisville Slugger Bat</h3>
+        <p class="price" data-price="149.99">$149.99</p>
+        <button class="add-to-cart" data-add="p-bb-004">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="baseball" data-id="p-bb-005">
+        <img src="images/baseball5.jpg" alt="Baseball Practice Net" />
+        <h3 class="product-title">Baseball Practice Net</h3>
+        <p class="price" data-price="89.99">$89.99</p>
+        <button class="add-to-cart" data-add="p-bb-005">Add to Cart</button>
+      </article>
+
+      <!-- Soccer -->
+      <article class="product-card" data-category="soccer" data-id="p-sc-001">
+        <img src="images/soccer1.jpg" alt="Adidas Soccer Ball" />
+        <h3 class="product-title">Adidas Soccer Ball</h3>
+        <p class="price" data-price="29.99">$29.99</p>
+        <button class="add-to-cart" data-add="p-sc-001">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="soccer" data-id="p-sc-002">
+        <img src="images/soccer2.jpg" alt="Nike Mercurial Cleats" />
+        <h3 class="product-title">Nike Mercurial Cleats</h3>
+        <p class="price" data-price="119.99">$119.99</p>
+        <button class="add-to-cart" data-add="p-sc-002">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="soccer" data-id="p-sc-003">
+        <img src="images/soccer3.jpg" alt="Soccer Goal Set" />
+        <h3 class="product-title">Soccer Goal Set</h3>
+        <p class="price" data-price="59.99">$59.99</p>
+        <button class="add-to-cart" data-add="p-sc-003">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="soccer" data-id="p-sc-004">
+        <img src="images/soccer4.jpg" alt="Soccer Shin Guards" />
+        <h3 class="product-title">Soccer Shin Guards</h3>
+        <p class="price" data-price="14.99">$14.99</p>
+        <button class="add-to-cart" data-add="p-sc-004">Add to Cart</button>
+      </article>
+
+      <!-- MMA -->
+      <article class="product-card" data-category="mma" data-id="p-mma-001">
+        <img src="images/mma1.jpg" alt="Everlast MMA Gloves" />
+        <h3 class="product-title">Everlast MMA Gloves</h3>
+        <p class="price" data-price="34.99">$34.99</p>
+        <button class="add-to-cart" data-add="p-mma-001">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="mma" data-id="p-mma-002">
+        <img src="images/mma2.jpg" alt="Venum Elite Shin Guards" />
+        <h3 class="product-title">Venum Elite Shin Guards</h3>
+        <p class="price" data-price="89.99">$89.99</p>
+        <button class="add-to-cart" data-add="p-mma-002">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="mma" data-id="p-mma-003">
+        <img src="images/mma3.jpg" alt="MMA Headgear" />
+        <h3 class="product-title">MMA Headgear</h3>
+        <p class="price" data-price="54.99">$54.99</p>
+        <button class="add-to-cart" data-add="p-mma-003">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="mma" data-id="p-mma-004">
+        <img src="images/mma4.jpg" alt="MMA Punching Bag" />
+        <h3 class="product-title">MMA Punching Bag</h3>
+        <p class="price" data-price="119.99">$119.99</p>
+        <button class="add-to-cart" data-add="p-mma-004">Add to Cart</button>
+      </article>
+
+      <!-- Fishing -->
+      <article class="product-card" data-category="fishing" data-id="p-fs-001">
+        <img src="images/fishing1.jpg" alt="Shimano Fishing Rod" />
+        <h3 class="product-title">Shimano Fishing Rod</h3>
+        <p class="price" data-price="49.99">$49.99</p>
+        <button class="add-to-cart" data-add="p-fs-001">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="fishing" data-id="p-fs-002">
+        <img src="images/fishing2.jpg" alt="Berkley Fishing Tackle Set" />
+        <h3 class="product-title">Berkley Fishing Tackle Set</h3>
+        <p class="price" data-price="24.99">$24.99</p>
+        <button class="add-to-cart" data-add="p-fs-002">Add to Cart</button>
+      </article>
+
+      <article class="product-card" data-category="fishing" data-id="p-fs-003">
+        <img src="images/fishing3.jpg" alt="Fishing Waders" />
+        <h3 class="product-title">Fishing Waders</h3>
+        <p class="price" data-price="89.99">$89.99</p>
+        <button class="add-to-cart" data-add="p-fs-003">Add to Cart</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> SportSmart. All rights reserved.</p>
+  </footer>
+
+  <!-- Your JS file -->
+  <script src="js/main.js"></script>
+</body>
+</html>

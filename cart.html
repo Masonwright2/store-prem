@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Store‑Prem — Cart</title>
+<link rel="stylesheet" href="Style.css" />
+<script src="main.js"></script>
+
+</head>
+<body data-page="cart">
+<header class="site-header">
+<div class="container row between center">
+<a href="index.html" class="logo">Store‑Prem</a>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="cart.html" class="active cart-link">Cart <span id="navCartCount" class="badge">0</span></a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h1>Your Cart</h1>
+<div id="cartEmpty" class="card center hidden">
+<p>Your cart is empty.</p>
+<a href="index.html" class="btn">Continue shopping</a>
+</div>
+
+
+<div id="cartWrap" class="cart-wrap hidden">
+<div class="cart-items" id="cartItems"></div>
+<aside class="cart-summary card">
+<h2>Order Summary</h2>
+<div class="row between"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+<div class="row between small"><span>Estimated Tax (6%)</span><span id="tax">$0.00</span></div>
+<div class="row between small"><span>Shipping</span><span>Free</span></div>
+<hr>
+<div class="row between total"><span>Total</span><strong id="total">$0.00</strong></div>
+<button id="checkoutBtn" class="btn btn-primary full">Checkout</button>
+<button id="clearBtn" class="btn danger full">Clear Cart</button>
+</aside>
+</div>
+</main>
+
+
+<footer class="site-footer">
+<div class="container row between wrap small">
+<p>© <span id="year"></span> Store‑Prem</p>
+<p>SportSmart</p>
+</div>
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
